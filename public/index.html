@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Telecom Tower & Caller Shield</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
+      color: #0f172a;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px;
+    }
+
+    /* Top Header Bar with Live Counts */
+    .top-header {
+      max-width: 1040px;
+      width: 100%;
+      background: #ffffff;
+      border-radius: 20px;
+      padding: 16px 28px;
+      margin-bottom: 24px;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .logo-area { display: flex; align-items: center; gap: 12px; }
+    .logo-icon {
+      width: 42px; height: 42px; background: #2563eb; color: #fff;
+      border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 20px;
+    }
+    .logo-text h2 { font-size: 18px; font-weight: 800; color: #0f172a; }
+    .logo-text span { font-size: 12px; color: #64748b; }
+
+    .header-counters { display: flex; gap: 14px; flex-wrap: wrap; }
+    .counter-pill {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .pill-total { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; }
+    .pill-spam { background: #fef2f2; color: #dc2626; border: 1px solid #fecaca; }
+    .pill-safe { background: #f0fdf4; color: #16a34a; border: 1px solid #bbf7d0; }
+    .counter-num { font-size: 16px; font-weight: 800; }
+
+    /* Main Grid */
+    .main-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 28px;
+      max-width: 1040px;
+      width: 100%;
+      background: #ffffff;
+      border-radius: 28px;
+      padding: 32px;
+      box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
+    }
+
+    @media (max-width: 850px) {
+      .main-grid { grid-template-columns: 1fr; }
+    }
+
+    h1 { font-size: 24px; font-weight: 800; color: #0f172a; margin-bottom: 6px; }
+    .subtitle { font-size: 14px; color: #64748b; margin-bottom: 20px; }
+
+    .carrier-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 20px; }
+    .carrier-box {
+      background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px;
+      padding: 10px 6px; text-align: center; font-size: 12px; font-weight: 700; color: #334155;
+    }
+    .carrier-box span { display: block; font-size: 18px; margin-bottom: 4px; }
+
+    input {
+      width: 100%; padding: 15px 18px; font-size: 17px; font-weight: 600;
+      border: 2px solid #cbd5e1; border-radius: 14px; outline: none; margin-bottom: 14px;
+    }
+    input:focus { border-color: #2563eb; }
+
+    .btn-group { display: flex; gap: 12px; margin-bottom: 20px; }
+    button { flex: 1; padding: 14px; font-size: 15px; font-weight: 700; border: none; border-radius: 14px; cursor: pointer; }
+    .btn-trace { background: #2563eb; color: #ffffff; }
+    .btn-spam { background: #fee2e2; color: #dc2626; }
+
+    .metadata-card { display: none; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 16px; padding: 16px; }
+    .op-title { font-size: 13px; font-weight: 700; color: #1d4ed8; margin-bottom: 12px; }
+    .stat-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+    .stat-cell { background: #fff; padding: 10px; border-radius: 10px; border: 1px solid #e2e8f0; text-align: center; }
+    .stat-cell small { display: block; font-size: 11px; color: #64748b; }
+    .stat-cell strong { font-size: 16px; color: #0f172a; }
+
+    /* Right Visual Stage */
+    .visual-stage {
+      background: linear-gradient(160deg, #0f172a 0%, #1e293b 100%);
+      border-radius: 22px; padding: 24px; color: #ffffff;
+      display: flex; flex-direction: column; justify-content: space-between; align-items: center; text-align: center;
+    }
+
+    .status-banner {
+      font-size: 12px; font-weight: 800; letter-spacing: 0.8px;
+      padding: 6px 16px; border-radius: 99px; background: rgba(255, 255, 255, 0.12);
+    }
+
+    .network-scene { display: flex; align-items: center; justify-content: space-between; width: 100%; padding: 16px 8px; }
+    .node-card {
+      width: 115px; height: 145px; background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 18px;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 10px;
+    }
+    .node-label { font-size: 11px; font-weight: 700; color: #94a3b8; margin-top: 8px; }
+
+    .signal-bridge { flex: 1; display: flex; align-items: center; justify-content: center; position: relative; }
+    .signal-line { width: 100%; height: 3px; background: #334155; }
+    .status-ring {
+      position: absolute; width: 58px; height: 58px; border-radius: 50%;
+      border: 3px solid #475569; background: #0f172a;
+      display: flex; align-items: center; justify-content: center; font-size: 22px;
+    }
+
+    @keyframes spamRedAlert {
+      0% { transform: scale(0.9); box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.85); border-color: #ef4444; }
+      70% { transform: scale(1.15); box-shadow: 0 0 0 22px rgba(239, 68, 68, 0); border-color: #ef4444; }
+      100% { transform: scale(0.9); box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); border-color: #ef4444; }
+    }
+    .mode-spam .status-ring { background: #dc2626; animation: spamRedAlert 0.8s infinite; }
+    .mode-spam .signal-line { background: #ef4444; }
+
+    @keyframes safeGreenRound {
+      0% { transform: rotate(0deg) scale(1); border-color: #22c55e; box-shadow: 0 0 18px rgba(34, 197, 94, 0.5); }
+      50% { transform: rotate(180deg) scale(1.12); border-color: #4ade80; box-shadow: 0 0 28px rgba(34, 197, 94, 0.8); }
+      100% { transform: rotate(360deg) scale(1); border-color: #22c55e; box-shadow: 0 0 18px rgba(34, 197, 94, 0.5); }
+    }
+    .mode-safe .status-ring { background: #16a34a; border-style: dashed; border-width: 4px; animation: safeGreenRound 4s infinite linear; }
+    .mode-safe .signal-line { background: #22c55e; }
+
+    .caller-num { font-size: 22px; font-weight: 700; margin-bottom: 4px; }
+    .caller-net { font-size: 13px; color: #94a3b8; }
+  </style>
+</head>
+<body>
+
+  <!-- Top Header with Live Counts -->
+  <header class="top-header">
+    <div class="logo-area">
+      <div class="logo-icon">🛡️</div>
+      <div class="logo-text">
+        <h2>AI Telecom Shield</h2>
+        <span>Real-Time Spam Call Detection</span>
+      </div>
+    </div>
+
+    <div class="header-counters">
+      <div class="counter-pill pill-total">📊 Total: <span class="counter-num" id="totalCount">0</span></div>
+      <div class="counter-pill pill-spam">🚨 Spam Reported: <span class="counter-num" id="spamCount">0</span></div>
+      <div class="counter-pill pill-safe">✅ Safe Numbers: <span class="counter-num" id="safeCount">0</span></div>
+    </div>
+  </header>
+
+  <div class="main-grid">
+    <div>
+      <h1>Spam Call Tower Shield</h1>
+      <p class="subtitle">Spam call analysis through telecom networks & machine learning</p>
+
+      <div class="carrier-grid">
+        <div class="carrier-box"><span>🔵</span>Jio 5G</div>
+        <div class="carrier-box"><span>🔴</span>Airtel</div>
+        <div class="carrier-box"><span>🟡</span>Vi</div>
+        <div class="carrier-box"><span>🟢</span>BSNL</div>
+      </div>
+
+      <input type="text" id="phoneInput" placeholder="please enter mobile number" maxlength="10">
+
+      <div class="btn-group">
+        <button type="button" id="searchBtn" class="btn-trace">Trace Signal</button>
+        <button type="button" id="reportBtn" class="btn-spam">Report Spam</button>
+      </div>
+
+      <div id="metadataCard" class="metadata-card">
+        <div id="opTitle" class="op-title">Network: Ready</div>
+        <div id="statRow"></div>
+      </div>
+    </div>
+
+    <div class="visual-stage" id="visualStage">
+      <div class="status-banner" id="statusBanner">TOWER STANDBY</div>
+
+      <div class="network-scene">
+        <div class="node-card">
+          <svg width="64" height="84" viewBox="0 0 120 160" fill="none">
+            <circle cx="60" cy="18" r="9" fill="#38bdf8"/>
+            <path d="M35 18 C35 5, 85 5, 85 18" stroke="#38bdf8" stroke-width="4" fill="none"/>
+            <polygon points="60,28 30,150 90,150" stroke="#e2e8f0" stroke-width="4" fill="rgba(56,189,248,0.12)"/>
+            <line x1="45" y1="75" x2="75" y2="75" stroke="#e2e8f0" stroke-width="3"/>
+            <line x1="38" y1="115" x2="82" y2="115" stroke="#e2e8f0" stroke-width="3"/>
+          </svg>
+          <div class="node-label">5G BASE TOWER</div>
+        </div>
+
+        <div class="signal-bridge">
+          <div class="signal-line"></div>
+          <div class="status-ring" id="statusIcon">📡</div>
+        </div>
+
+        <div class="node-card">
+          <svg width="56" height="84" viewBox="0 0 80 130" fill="none">
+            <rect x="10" y="6" width="60" height="118" rx="12" fill="#0f172a" stroke="#94a3b8" stroke-width="4"/>
+            <rect x="16" y="18" width="48" height="88" rx="6" fill="#1e293b"/>
+            <circle cx="40" cy="115" r="4" fill="#94a3b8"/>
+            <text x="40" y="68" text-anchor="middle" fill="#38bdf8" font-size="16" font-weight="bold">5G</text>
+          </svg>
+          <div class="node-label">USER DEVICE</div>
+        </div>
+      </div>
+
+      <div>
+        <div class="caller-num" id="callerNum">+91 XXXXX XXXXX</div>
+        <div class="caller-net" id="callerNet">Waiting for call trace...</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

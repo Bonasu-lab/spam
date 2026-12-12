@@ -1,0 +1,3518 @@
+[
+  {
+    "phoneNumber": "1408660617",
+    "callsPerDay": 126,
+    "avgDurationSec": 4,
+    "spamReports": 20,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1408281990",
+    "callsPerDay": 122,
+    "avgDurationSec": 8,
+    "spamReports": 56,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1403456218",
+    "callsPerDay": 185,
+    "avgDurationSec": 7,
+    "spamReports": 36,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1608058636",
+    "callsPerDay": 173,
+    "avgDurationSec": 6,
+    "spamReports": 87,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1402329194",
+    "callsPerDay": 184,
+    "avgDurationSec": 6,
+    "spamReports": 68,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1404612056",
+    "callsPerDay": 414,
+    "avgDurationSec": 7,
+    "spamReports": 69,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1602237089",
+    "callsPerDay": 385,
+    "avgDurationSec": 9,
+    "spamReports": 85,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1401345610",
+    "callsPerDay": 223,
+    "avgDurationSec": 14,
+    "spamReports": 103,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1409648524",
+    "callsPerDay": 339,
+    "avgDurationSec": 6,
+    "spamReports": 69,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1403348004",
+    "callsPerDay": 418,
+    "avgDurationSec": 13,
+    "spamReports": 72,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1601511507",
+    "callsPerDay": 270,
+    "avgDurationSec": 9,
+    "spamReports": 21,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1609378355",
+    "callsPerDay": 222,
+    "avgDurationSec": 11,
+    "spamReports": 53,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1601964722",
+    "callsPerDay": 402,
+    "avgDurationSec": 13,
+    "spamReports": 74,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1407466001",
+    "callsPerDay": 378,
+    "avgDurationSec": 3,
+    "spamReports": 31,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1608755545",
+    "callsPerDay": 186,
+    "avgDurationSec": 8,
+    "spamReports": 58,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1607090076",
+    "callsPerDay": 336,
+    "avgDurationSec": 5,
+    "spamReports": 79,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1606000977",
+    "callsPerDay": 444,
+    "avgDurationSec": 6,
+    "spamReports": 109,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1604794208",
+    "callsPerDay": 296,
+    "avgDurationSec": 9,
+    "spamReports": 72,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1407335938",
+    "callsPerDay": 335,
+    "avgDurationSec": 6,
+    "spamReports": 44,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1407706752",
+    "callsPerDay": 116,
+    "avgDurationSec": 10,
+    "spamReports": 23,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1601788730",
+    "callsPerDay": 377,
+    "avgDurationSec": 12,
+    "spamReports": 92,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1408439485",
+    "callsPerDay": 304,
+    "avgDurationSec": 9,
+    "spamReports": 107,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1403221919",
+    "callsPerDay": 282,
+    "avgDurationSec": 3,
+    "spamReports": 46,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1402315770",
+    "callsPerDay": 331,
+    "avgDurationSec": 3,
+    "spamReports": 82,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1609195676",
+    "callsPerDay": 307,
+    "avgDurationSec": 13,
+    "spamReports": 69,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1604668417",
+    "callsPerDay": 302,
+    "avgDurationSec": 14,
+    "spamReports": 113,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1401507956",
+    "callsPerDay": 427,
+    "avgDurationSec": 7,
+    "spamReports": 32,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1603962530",
+    "callsPerDay": 224,
+    "avgDurationSec": 7,
+    "spamReports": 22,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1406533140",
+    "callsPerDay": 357,
+    "avgDurationSec": 7,
+    "spamReports": 101,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1401359416",
+    "callsPerDay": 296,
+    "avgDurationSec": 5,
+    "spamReports": 83,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1609032310",
+    "callsPerDay": 326,
+    "avgDurationSec": 9,
+    "spamReports": 24,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1406206247",
+    "callsPerDay": 248,
+    "avgDurationSec": 7,
+    "spamReports": 52,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1609212480",
+    "callsPerDay": 148,
+    "avgDurationSec": 4,
+    "spamReports": 57,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1609938755",
+    "callsPerDay": 191,
+    "avgDurationSec": 5,
+    "spamReports": 96,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1603361983",
+    "callsPerDay": 372,
+    "avgDurationSec": 9,
+    "spamReports": 35,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1604012052",
+    "callsPerDay": 319,
+    "avgDurationSec": 12,
+    "spamReports": 107,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1409199199",
+    "callsPerDay": 329,
+    "avgDurationSec": 3,
+    "spamReports": 51,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1407725949",
+    "callsPerDay": 405,
+    "avgDurationSec": 12,
+    "spamReports": 93,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1407719955",
+    "callsPerDay": 411,
+    "avgDurationSec": 11,
+    "spamReports": 116,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1602373789",
+    "callsPerDay": 139,
+    "avgDurationSec": 12,
+    "spamReports": 48,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1401613175",
+    "callsPerDay": 175,
+    "avgDurationSec": 12,
+    "spamReports": 40,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1403789208",
+    "callsPerDay": 383,
+    "avgDurationSec": 14,
+    "spamReports": 78,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1401704224",
+    "callsPerDay": 126,
+    "avgDurationSec": 14,
+    "spamReports": 31,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1404849740",
+    "callsPerDay": 295,
+    "avgDurationSec": 9,
+    "spamReports": 105,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1402115736",
+    "callsPerDay": 226,
+    "avgDurationSec": 11,
+    "spamReports": 21,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1608028171",
+    "callsPerDay": 113,
+    "avgDurationSec": 5,
+    "spamReports": 20,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1408683196",
+    "callsPerDay": 278,
+    "avgDurationSec": 11,
+    "spamReports": 22,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1409042540",
+    "callsPerDay": 389,
+    "avgDurationSec": 13,
+    "spamReports": 106,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1601456644",
+    "callsPerDay": 265,
+    "avgDurationSec": 10,
+    "spamReports": 69,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1404822986",
+    "callsPerDay": 179,
+    "avgDurationSec": 4,
+    "spamReports": 59,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1404951527",
+    "callsPerDay": 335,
+    "avgDurationSec": 14,
+    "spamReports": 53,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1605938931",
+    "callsPerDay": 245,
+    "avgDurationSec": 13,
+    "spamReports": 104,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1605951368",
+    "callsPerDay": 421,
+    "avgDurationSec": 5,
+    "spamReports": 74,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1607270932",
+    "callsPerDay": 155,
+    "avgDurationSec": 9,
+    "spamReports": 119,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1607082535",
+    "callsPerDay": 152,
+    "avgDurationSec": 5,
+    "spamReports": 25,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1406611843",
+    "callsPerDay": 340,
+    "avgDurationSec": 9,
+    "spamReports": 109,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1608251021",
+    "callsPerDay": 115,
+    "avgDurationSec": 13,
+    "spamReports": 57,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1607031915",
+    "callsPerDay": 224,
+    "avgDurationSec": 7,
+    "spamReports": 37,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1409025986",
+    "callsPerDay": 330,
+    "avgDurationSec": 12,
+    "spamReports": 113,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1606556163",
+    "callsPerDay": 123,
+    "avgDurationSec": 13,
+    "spamReports": 59,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1605356549",
+    "callsPerDay": 113,
+    "avgDurationSec": 11,
+    "spamReports": 63,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1401685563",
+    "callsPerDay": 313,
+    "avgDurationSec": 4,
+    "spamReports": 92,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1406793810",
+    "callsPerDay": 133,
+    "avgDurationSec": 8,
+    "spamReports": 91,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1607880102",
+    "callsPerDay": 392,
+    "avgDurationSec": 14,
+    "spamReports": 90,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1603493936",
+    "callsPerDay": 337,
+    "avgDurationSec": 12,
+    "spamReports": 44,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1609645886",
+    "callsPerDay": 440,
+    "avgDurationSec": 14,
+    "spamReports": 64,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1602814354",
+    "callsPerDay": 376,
+    "avgDurationSec": 3,
+    "spamReports": 21,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1403906440",
+    "callsPerDay": 239,
+    "avgDurationSec": 10,
+    "spamReports": 40,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1409673958",
+    "callsPerDay": 260,
+    "avgDurationSec": 14,
+    "spamReports": 117,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1401249013",
+    "callsPerDay": 323,
+    "avgDurationSec": 7,
+    "spamReports": 45,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1607980047",
+    "callsPerDay": 100,
+    "avgDurationSec": 11,
+    "spamReports": 97,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1405213519",
+    "callsPerDay": 415,
+    "avgDurationSec": 4,
+    "spamReports": 31,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1602965049",
+    "callsPerDay": 339,
+    "avgDurationSec": 3,
+    "spamReports": 53,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1405326886",
+    "callsPerDay": 368,
+    "avgDurationSec": 12,
+    "spamReports": 85,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1604864940",
+    "callsPerDay": 229,
+    "avgDurationSec": 10,
+    "spamReports": 65,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1402992536",
+    "callsPerDay": 143,
+    "avgDurationSec": 9,
+    "spamReports": 40,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1601304769",
+    "callsPerDay": 314,
+    "avgDurationSec": 9,
+    "spamReports": 106,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1403630465",
+    "callsPerDay": 301,
+    "avgDurationSec": 11,
+    "spamReports": 47,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1603467705",
+    "callsPerDay": 181,
+    "avgDurationSec": 8,
+    "spamReports": 33,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1403173484",
+    "callsPerDay": 401,
+    "avgDurationSec": 6,
+    "spamReports": 34,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1605254112",
+    "callsPerDay": 225,
+    "avgDurationSec": 4,
+    "spamReports": 98,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1407895973",
+    "callsPerDay": 214,
+    "avgDurationSec": 10,
+    "spamReports": 30,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1603859911",
+    "callsPerDay": 317,
+    "avgDurationSec": 9,
+    "spamReports": 95,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1602039621",
+    "callsPerDay": 323,
+    "avgDurationSec": 9,
+    "spamReports": 84,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1408787741",
+    "callsPerDay": 277,
+    "avgDurationSec": 13,
+    "spamReports": 94,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1403659581",
+    "callsPerDay": 334,
+    "avgDurationSec": 4,
+    "spamReports": 89,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1601664787",
+    "callsPerDay": 420,
+    "avgDurationSec": 13,
+    "spamReports": 86,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1608011472",
+    "callsPerDay": 363,
+    "avgDurationSec": 8,
+    "spamReports": 87,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1407333161",
+    "callsPerDay": 128,
+    "avgDurationSec": 8,
+    "spamReports": 73,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1601567896",
+    "callsPerDay": 118,
+    "avgDurationSec": 5,
+    "spamReports": 32,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1609116807",
+    "callsPerDay": 311,
+    "avgDurationSec": 3,
+    "spamReports": 60,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1402036478",
+    "callsPerDay": 404,
+    "avgDurationSec": 8,
+    "spamReports": 81,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1609326578",
+    "callsPerDay": 321,
+    "avgDurationSec": 13,
+    "spamReports": 103,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1608674014",
+    "callsPerDay": 201,
+    "avgDurationSec": 6,
+    "spamReports": 83,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1408673299",
+    "callsPerDay": 262,
+    "avgDurationSec": 10,
+    "spamReports": 48,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1408257172",
+    "callsPerDay": 357,
+    "avgDurationSec": 14,
+    "spamReports": 109,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1404489614",
+    "callsPerDay": 434,
+    "avgDurationSec": 9,
+    "spamReports": 75,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1604802024",
+    "callsPerDay": 278,
+    "avgDurationSec": 11,
+    "spamReports": 89,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1406104613",
+    "callsPerDay": 377,
+    "avgDurationSec": 9,
+    "spamReports": 84,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1603439033",
+    "callsPerDay": 417,
+    "avgDurationSec": 4,
+    "spamReports": 100,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1601905891",
+    "callsPerDay": 190,
+    "avgDurationSec": 4,
+    "spamReports": 62,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1407175924",
+    "callsPerDay": 272,
+    "avgDurationSec": 10,
+    "spamReports": 99,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1402356602",
+    "callsPerDay": 110,
+    "avgDurationSec": 3,
+    "spamReports": 73,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1601106694",
+    "callsPerDay": 343,
+    "avgDurationSec": 7,
+    "spamReports": 92,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1603836714",
+    "callsPerDay": 321,
+    "avgDurationSec": 13,
+    "spamReports": 115,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1401305690",
+    "callsPerDay": 304,
+    "avgDurationSec": 6,
+    "spamReports": 62,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1409913115",
+    "callsPerDay": 337,
+    "avgDurationSec": 7,
+    "spamReports": 74,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1408895860",
+    "callsPerDay": 281,
+    "avgDurationSec": 12,
+    "spamReports": 79,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1606387153",
+    "callsPerDay": 237,
+    "avgDurationSec": 12,
+    "spamReports": 108,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1608708602",
+    "callsPerDay": 141,
+    "avgDurationSec": 13,
+    "spamReports": 70,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1602470937",
+    "callsPerDay": 191,
+    "avgDurationSec": 7,
+    "spamReports": 84,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1404396732",
+    "callsPerDay": 166,
+    "avgDurationSec": 5,
+    "spamReports": 103,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1607460018",
+    "callsPerDay": 430,
+    "avgDurationSec": 11,
+    "spamReports": 59,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1408858767",
+    "callsPerDay": 430,
+    "avgDurationSec": 13,
+    "spamReports": 47,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1606014020",
+    "callsPerDay": 218,
+    "avgDurationSec": 13,
+    "spamReports": 64,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1601616076",
+    "callsPerDay": 130,
+    "avgDurationSec": 13,
+    "spamReports": 29,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1405144460",
+    "callsPerDay": 151,
+    "avgDurationSec": 13,
+    "spamReports": 63,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1604963719",
+    "callsPerDay": 163,
+    "avgDurationSec": 3,
+    "spamReports": 68,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1405254051",
+    "callsPerDay": 295,
+    "avgDurationSec": 7,
+    "spamReports": 112,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1402049190",
+    "callsPerDay": 393,
+    "avgDurationSec": 11,
+    "spamReports": 65,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1604364741",
+    "callsPerDay": 121,
+    "avgDurationSec": 8,
+    "spamReports": 114,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1606942807",
+    "callsPerDay": 106,
+    "avgDurationSec": 4,
+    "spamReports": 63,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1407472411",
+    "callsPerDay": 155,
+    "avgDurationSec": 10,
+    "spamReports": 115,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1602370772",
+    "callsPerDay": 334,
+    "avgDurationSec": 4,
+    "spamReports": 28,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1609864246",
+    "callsPerDay": 306,
+    "avgDurationSec": 11,
+    "spamReports": 85,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1408525200",
+    "callsPerDay": 340,
+    "avgDurationSec": 4,
+    "spamReports": 47,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1609925177",
+    "callsPerDay": 150,
+    "avgDurationSec": 3,
+    "spamReports": 24,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1605544616",
+    "callsPerDay": 432,
+    "avgDurationSec": 9,
+    "spamReports": 109,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1609078578",
+    "callsPerDay": 449,
+    "avgDurationSec": 5,
+    "spamReports": 115,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1602789716",
+    "callsPerDay": 259,
+    "avgDurationSec": 7,
+    "spamReports": 43,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1602518442",
+    "callsPerDay": 326,
+    "avgDurationSec": 4,
+    "spamReports": 116,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1608371048",
+    "callsPerDay": 253,
+    "avgDurationSec": 9,
+    "spamReports": 58,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1606770459",
+    "callsPerDay": 423,
+    "avgDurationSec": 14,
+    "spamReports": 66,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1401700254",
+    "callsPerDay": 182,
+    "avgDurationSec": 14,
+    "spamReports": 110,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1602783859",
+    "callsPerDay": 143,
+    "avgDurationSec": 3,
+    "spamReports": 107,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1404218042",
+    "callsPerDay": 211,
+    "avgDurationSec": 6,
+    "spamReports": 53,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1409384742",
+    "callsPerDay": 160,
+    "avgDurationSec": 13,
+    "spamReports": 59,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1406839705",
+    "callsPerDay": 389,
+    "avgDurationSec": 6,
+    "spamReports": 66,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1606468471",
+    "callsPerDay": 415,
+    "avgDurationSec": 7,
+    "spamReports": 55,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1402045359",
+    "callsPerDay": 206,
+    "avgDurationSec": 8,
+    "spamReports": 23,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1609093108",
+    "callsPerDay": 436,
+    "avgDurationSec": 6,
+    "spamReports": 25,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1409793366",
+    "callsPerDay": 375,
+    "avgDurationSec": 6,
+    "spamReports": 40,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1607080182",
+    "callsPerDay": 262,
+    "avgDurationSec": 3,
+    "spamReports": 20,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1401121472",
+    "callsPerDay": 235,
+    "avgDurationSec": 6,
+    "spamReports": 64,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1605607501",
+    "callsPerDay": 285,
+    "avgDurationSec": 5,
+    "spamReports": 82,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1406312929",
+    "callsPerDay": 267,
+    "avgDurationSec": 12,
+    "spamReports": 104,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1409974719",
+    "callsPerDay": 401,
+    "avgDurationSec": 11,
+    "spamReports": 112,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1601413331",
+    "callsPerDay": 338,
+    "avgDurationSec": 3,
+    "spamReports": 32,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1404173124",
+    "callsPerDay": 346,
+    "avgDurationSec": 5,
+    "spamReports": 63,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1406914847",
+    "callsPerDay": 395,
+    "avgDurationSec": 4,
+    "spamReports": 88,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1405990530",
+    "callsPerDay": 148,
+    "avgDurationSec": 13,
+    "spamReports": 37,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1403300904",
+    "callsPerDay": 107,
+    "avgDurationSec": 14,
+    "spamReports": 68,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1602741341",
+    "callsPerDay": 301,
+    "avgDurationSec": 5,
+    "spamReports": 63,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1402445280",
+    "callsPerDay": 158,
+    "avgDurationSec": 12,
+    "spamReports": 27,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1407004578",
+    "callsPerDay": 422,
+    "avgDurationSec": 6,
+    "spamReports": 103,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1408491435",
+    "callsPerDay": 431,
+    "avgDurationSec": 9,
+    "spamReports": 25,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1406077180",
+    "callsPerDay": 140,
+    "avgDurationSec": 9,
+    "spamReports": 29,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1404320906",
+    "callsPerDay": 390,
+    "avgDurationSec": 8,
+    "spamReports": 93,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1407526127",
+    "callsPerDay": 127,
+    "avgDurationSec": 4,
+    "spamReports": 20,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1407427879",
+    "callsPerDay": 386,
+    "avgDurationSec": 8,
+    "spamReports": 111,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1406651816",
+    "callsPerDay": 379,
+    "avgDurationSec": 7,
+    "spamReports": 43,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1604912322",
+    "callsPerDay": 252,
+    "avgDurationSec": 13,
+    "spamReports": 39,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1606537112",
+    "callsPerDay": 144,
+    "avgDurationSec": 3,
+    "spamReports": 59,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1407936445",
+    "callsPerDay": 443,
+    "avgDurationSec": 4,
+    "spamReports": 85,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1607605558",
+    "callsPerDay": 220,
+    "avgDurationSec": 14,
+    "spamReports": 77,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1401305213",
+    "callsPerDay": 218,
+    "avgDurationSec": 10,
+    "spamReports": 93,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1604991836",
+    "callsPerDay": 149,
+    "avgDurationSec": 14,
+    "spamReports": 46,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1603600162",
+    "callsPerDay": 401,
+    "avgDurationSec": 9,
+    "spamReports": 102,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1603098424",
+    "callsPerDay": 331,
+    "avgDurationSec": 10,
+    "spamReports": 115,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1402995783",
+    "callsPerDay": 265,
+    "avgDurationSec": 5,
+    "spamReports": 45,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1602510507",
+    "callsPerDay": 136,
+    "avgDurationSec": 11,
+    "spamReports": 38,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1605694654",
+    "callsPerDay": 357,
+    "avgDurationSec": 11,
+    "spamReports": 44,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1608641206",
+    "callsPerDay": 124,
+    "avgDurationSec": 10,
+    "spamReports": 108,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1604506949",
+    "callsPerDay": 356,
+    "avgDurationSec": 5,
+    "spamReports": 41,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1608355811",
+    "callsPerDay": 396,
+    "avgDurationSec": 8,
+    "spamReports": 75,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1408431370",
+    "callsPerDay": 409,
+    "avgDurationSec": 12,
+    "spamReports": 90,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1609400499",
+    "callsPerDay": 446,
+    "avgDurationSec": 6,
+    "spamReports": 94,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1409476204",
+    "callsPerDay": 242,
+    "avgDurationSec": 3,
+    "spamReports": 25,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1601140083",
+    "callsPerDay": 249,
+    "avgDurationSec": 10,
+    "spamReports": 27,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1603296885",
+    "callsPerDay": 106,
+    "avgDurationSec": 11,
+    "spamReports": 84,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1605402368",
+    "callsPerDay": 245,
+    "avgDurationSec": 10,
+    "spamReports": 21,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1603084882",
+    "callsPerDay": 186,
+    "avgDurationSec": 13,
+    "spamReports": 93,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1408035335",
+    "callsPerDay": 401,
+    "avgDurationSec": 10,
+    "spamReports": 40,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1408536794",
+    "callsPerDay": 390,
+    "avgDurationSec": 9,
+    "spamReports": 91,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1407439648",
+    "callsPerDay": 319,
+    "avgDurationSec": 14,
+    "spamReports": 114,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1606085627",
+    "callsPerDay": 284,
+    "avgDurationSec": 9,
+    "spamReports": 93,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1407104707",
+    "callsPerDay": 205,
+    "avgDurationSec": 7,
+    "spamReports": 65,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1608036412",
+    "callsPerDay": 405,
+    "avgDurationSec": 9,
+    "spamReports": 64,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1605050086",
+    "callsPerDay": 374,
+    "avgDurationSec": 5,
+    "spamReports": 37,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1607137758",
+    "callsPerDay": 154,
+    "avgDurationSec": 3,
+    "spamReports": 93,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1603281520",
+    "callsPerDay": 315,
+    "avgDurationSec": 3,
+    "spamReports": 49,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1408264574",
+    "callsPerDay": 175,
+    "avgDurationSec": 9,
+    "spamReports": 32,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1601226241",
+    "callsPerDay": 260,
+    "avgDurationSec": 8,
+    "spamReports": 59,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1607328360",
+    "callsPerDay": 328,
+    "avgDurationSec": 5,
+    "spamReports": 86,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1601444165",
+    "callsPerDay": 119,
+    "avgDurationSec": 9,
+    "spamReports": 105,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1609838338",
+    "callsPerDay": 136,
+    "avgDurationSec": 6,
+    "spamReports": 60,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1408963200",
+    "callsPerDay": 217,
+    "avgDurationSec": 9,
+    "spamReports": 97,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1401862802",
+    "callsPerDay": 409,
+    "avgDurationSec": 4,
+    "spamReports": 33,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1606224624",
+    "callsPerDay": 404,
+    "avgDurationSec": 11,
+    "spamReports": 99,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1406523201",
+    "callsPerDay": 167,
+    "avgDurationSec": 12,
+    "spamReports": 51,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1606890652",
+    "callsPerDay": 179,
+    "avgDurationSec": 7,
+    "spamReports": 22,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1402519209",
+    "callsPerDay": 349,
+    "avgDurationSec": 9,
+    "spamReports": 24,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1606277810",
+    "callsPerDay": 279,
+    "avgDurationSec": 7,
+    "spamReports": 70,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1607442162",
+    "callsPerDay": 157,
+    "avgDurationSec": 10,
+    "spamReports": 28,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1405489516",
+    "callsPerDay": 441,
+    "avgDurationSec": 3,
+    "spamReports": 109,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1406754983",
+    "callsPerDay": 436,
+    "avgDurationSec": 11,
+    "spamReports": 87,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1404160305",
+    "callsPerDay": 339,
+    "avgDurationSec": 3,
+    "spamReports": 102,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1402069534",
+    "callsPerDay": 116,
+    "avgDurationSec": 11,
+    "spamReports": 105,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1405701271",
+    "callsPerDay": 320,
+    "avgDurationSec": 4,
+    "spamReports": 65,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1607384207",
+    "callsPerDay": 180,
+    "avgDurationSec": 11,
+    "spamReports": 106,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1403071727",
+    "callsPerDay": 433,
+    "avgDurationSec": 10,
+    "spamReports": 28,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1407077942",
+    "callsPerDay": 429,
+    "avgDurationSec": 10,
+    "spamReports": 47,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1404945843",
+    "callsPerDay": 105,
+    "avgDurationSec": 9,
+    "spamReports": 80,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1605248966",
+    "callsPerDay": 244,
+    "avgDurationSec": 3,
+    "spamReports": 33,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1607089810",
+    "callsPerDay": 304,
+    "avgDurationSec": 4,
+    "spamReports": 29,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1601352810",
+    "callsPerDay": 246,
+    "avgDurationSec": 10,
+    "spamReports": 103,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1608714293",
+    "callsPerDay": 231,
+    "avgDurationSec": 10,
+    "spamReports": 56,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1602895122",
+    "callsPerDay": 165,
+    "avgDurationSec": 7,
+    "spamReports": 77,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1404184459",
+    "callsPerDay": 322,
+    "avgDurationSec": 14,
+    "spamReports": 87,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1407843977",
+    "callsPerDay": 123,
+    "avgDurationSec": 13,
+    "spamReports": 86,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1407601454",
+    "callsPerDay": 448,
+    "avgDurationSec": 9,
+    "spamReports": 49,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1603942156",
+    "callsPerDay": 433,
+    "avgDurationSec": 12,
+    "spamReports": 55,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1608753605",
+    "callsPerDay": 325,
+    "avgDurationSec": 3,
+    "spamReports": 54,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1601295582",
+    "callsPerDay": 400,
+    "avgDurationSec": 5,
+    "spamReports": 92,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1401947321",
+    "callsPerDay": 288,
+    "avgDurationSec": 11,
+    "spamReports": 75,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1607351762",
+    "callsPerDay": 129,
+    "avgDurationSec": 3,
+    "spamReports": 49,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1408412920",
+    "callsPerDay": 287,
+    "avgDurationSec": 4,
+    "spamReports": 65,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1607520755",
+    "callsPerDay": 391,
+    "avgDurationSec": 4,
+    "spamReports": 37,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1602674109",
+    "callsPerDay": 385,
+    "avgDurationSec": 13,
+    "spamReports": 55,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1407992218",
+    "callsPerDay": 356,
+    "avgDurationSec": 5,
+    "spamReports": 115,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1404191849",
+    "callsPerDay": 155,
+    "avgDurationSec": 11,
+    "spamReports": 69,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1601098083",
+    "callsPerDay": 103,
+    "avgDurationSec": 8,
+    "spamReports": 96,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1401122370",
+    "callsPerDay": 308,
+    "avgDurationSec": 4,
+    "spamReports": 42,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1605554760",
+    "callsPerDay": 406,
+    "avgDurationSec": 4,
+    "spamReports": 76,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1401124954",
+    "callsPerDay": 436,
+    "avgDurationSec": 6,
+    "spamReports": 22,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1406690571",
+    "callsPerDay": 294,
+    "avgDurationSec": 12,
+    "spamReports": 55,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1607032033",
+    "callsPerDay": 163,
+    "avgDurationSec": 5,
+    "spamReports": 24,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1602174360",
+    "callsPerDay": 138,
+    "avgDurationSec": 14,
+    "spamReports": 110,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1408056086",
+    "callsPerDay": 432,
+    "avgDurationSec": 14,
+    "spamReports": 74,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1604202206",
+    "callsPerDay": 430,
+    "avgDurationSec": 7,
+    "spamReports": 51,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1604342536",
+    "callsPerDay": 200,
+    "avgDurationSec": 8,
+    "spamReports": 111,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1407876665",
+    "callsPerDay": 178,
+    "avgDurationSec": 5,
+    "spamReports": 108,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1403099432",
+    "callsPerDay": 403,
+    "avgDurationSec": 10,
+    "spamReports": 77,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1602921395",
+    "callsPerDay": 306,
+    "avgDurationSec": 14,
+    "spamReports": 32,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1608192129",
+    "callsPerDay": 103,
+    "avgDurationSec": 3,
+    "spamReports": 71,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1404615821",
+    "callsPerDay": 174,
+    "avgDurationSec": 13,
+    "spamReports": 84,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1605131512",
+    "callsPerDay": 121,
+    "avgDurationSec": 10,
+    "spamReports": 81,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1604474564",
+    "callsPerDay": 148,
+    "avgDurationSec": 6,
+    "spamReports": 70,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1605774279",
+    "callsPerDay": 150,
+    "avgDurationSec": 13,
+    "spamReports": 78,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1605915830",
+    "callsPerDay": 257,
+    "avgDurationSec": 9,
+    "spamReports": 27,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "7748839124",
+    "callsPerDay": 2,
+    "avgDurationSec": 133,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9114753917",
+    "callsPerDay": 13,
+    "avgDurationSec": 274,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9126281297",
+    "callsPerDay": 2,
+    "avgDurationSec": 156,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6395923538",
+    "callsPerDay": 10,
+    "avgDurationSec": 113,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9828745312",
+    "callsPerDay": 7,
+    "avgDurationSec": 136,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9885528279",
+    "callsPerDay": 11,
+    "avgDurationSec": 138,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8878347525",
+    "callsPerDay": 10,
+    "avgDurationSec": 250,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7723466257",
+    "callsPerDay": 12,
+    "avgDurationSec": 175,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7797312337",
+    "callsPerDay": 5,
+    "avgDurationSec": 226,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9179302602",
+    "callsPerDay": 9,
+    "avgDurationSec": 196,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8814348235",
+    "callsPerDay": 10,
+    "avgDurationSec": 263,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9166659924",
+    "callsPerDay": 12,
+    "avgDurationSec": 221,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9143247130",
+    "callsPerDay": 5,
+    "avgDurationSec": 99,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9815778621",
+    "callsPerDay": 8,
+    "avgDurationSec": 151,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9852105147",
+    "callsPerDay": 12,
+    "avgDurationSec": 195,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6346111052",
+    "callsPerDay": 6,
+    "avgDurationSec": 99,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7770602030",
+    "callsPerDay": 1,
+    "avgDurationSec": 281,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9876646227",
+    "callsPerDay": 15,
+    "avgDurationSec": 179,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9891503142",
+    "callsPerDay": 14,
+    "avgDurationSec": 214,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9818667055",
+    "callsPerDay": 4,
+    "avgDurationSec": 99,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6326842427",
+    "callsPerDay": 7,
+    "avgDurationSec": 108,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9873262076",
+    "callsPerDay": 6,
+    "avgDurationSec": 66,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9812294764",
+    "callsPerDay": 15,
+    "avgDurationSec": 272,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8885842563",
+    "callsPerDay": 3,
+    "avgDurationSec": 347,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9866664094",
+    "callsPerDay": 6,
+    "avgDurationSec": 351,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7756101297",
+    "callsPerDay": 8,
+    "avgDurationSec": 128,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9122404665",
+    "callsPerDay": 10,
+    "avgDurationSec": 244,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9843635432",
+    "callsPerDay": 14,
+    "avgDurationSec": 278,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7713172337",
+    "callsPerDay": 3,
+    "avgDurationSec": 327,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9853145676",
+    "callsPerDay": 4,
+    "avgDurationSec": 89,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7739833242",
+    "callsPerDay": 8,
+    "avgDurationSec": 311,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9125531414",
+    "callsPerDay": 5,
+    "avgDurationSec": 317,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7712681891",
+    "callsPerDay": 8,
+    "avgDurationSec": 295,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9164206757",
+    "callsPerDay": 10,
+    "avgDurationSec": 280,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6393631833",
+    "callsPerDay": 14,
+    "avgDurationSec": 227,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9810441802",
+    "callsPerDay": 3,
+    "avgDurationSec": 287,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7710448457",
+    "callsPerDay": 12,
+    "avgDurationSec": 77,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6393541214",
+    "callsPerDay": 5,
+    "avgDurationSec": 107,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7743794516",
+    "callsPerDay": 2,
+    "avgDurationSec": 340,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9114168363",
+    "callsPerDay": 13,
+    "avgDurationSec": 215,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7739446939",
+    "callsPerDay": 14,
+    "avgDurationSec": 218,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9868404250",
+    "callsPerDay": 15,
+    "avgDurationSec": 155,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9833897581",
+    "callsPerDay": 12,
+    "avgDurationSec": 180,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9893900945",
+    "callsPerDay": 5,
+    "avgDurationSec": 260,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6321743551",
+    "callsPerDay": 14,
+    "avgDurationSec": 77,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8882477322",
+    "callsPerDay": 10,
+    "avgDurationSec": 169,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7716441340",
+    "callsPerDay": 10,
+    "avgDurationSec": 197,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9840683415",
+    "callsPerDay": 1,
+    "avgDurationSec": 255,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8895153141",
+    "callsPerDay": 14,
+    "avgDurationSec": 314,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7729112557",
+    "callsPerDay": 15,
+    "avgDurationSec": 230,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9115571269",
+    "callsPerDay": 13,
+    "avgDurationSec": 153,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9198593194",
+    "callsPerDay": 4,
+    "avgDurationSec": 243,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9165715795",
+    "callsPerDay": 11,
+    "avgDurationSec": 221,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9155477632",
+    "callsPerDay": 9,
+    "avgDurationSec": 302,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7768494142",
+    "callsPerDay": 3,
+    "avgDurationSec": 232,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7754456823",
+    "callsPerDay": 8,
+    "avgDurationSec": 178,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7733080054",
+    "callsPerDay": 13,
+    "avgDurationSec": 248,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6312838792",
+    "callsPerDay": 7,
+    "avgDurationSec": 106,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9831431744",
+    "callsPerDay": 13,
+    "avgDurationSec": 288,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9110877978",
+    "callsPerDay": 5,
+    "avgDurationSec": 359,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9198176388",
+    "callsPerDay": 10,
+    "avgDurationSec": 113,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9830246001",
+    "callsPerDay": 9,
+    "avgDurationSec": 211,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7769376633",
+    "callsPerDay": 11,
+    "avgDurationSec": 265,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6392785317",
+    "callsPerDay": 7,
+    "avgDurationSec": 305,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9886400117",
+    "callsPerDay": 2,
+    "avgDurationSec": 158,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7730118210",
+    "callsPerDay": 15,
+    "avgDurationSec": 191,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9138854191",
+    "callsPerDay": 9,
+    "avgDurationSec": 88,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9168947744",
+    "callsPerDay": 7,
+    "avgDurationSec": 340,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9190522653",
+    "callsPerDay": 1,
+    "avgDurationSec": 93,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6382029941",
+    "callsPerDay": 1,
+    "avgDurationSec": 254,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6337240472",
+    "callsPerDay": 5,
+    "avgDurationSec": 76,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7747282588",
+    "callsPerDay": 8,
+    "avgDurationSec": 205,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8817468316",
+    "callsPerDay": 5,
+    "avgDurationSec": 186,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7728098274",
+    "callsPerDay": 1,
+    "avgDurationSec": 88,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7790926718",
+    "callsPerDay": 12,
+    "avgDurationSec": 331,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9852405444",
+    "callsPerDay": 1,
+    "avgDurationSec": 357,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7778186242",
+    "callsPerDay": 9,
+    "avgDurationSec": 156,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9882042116",
+    "callsPerDay": 2,
+    "avgDurationSec": 137,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8861410824",
+    "callsPerDay": 6,
+    "avgDurationSec": 292,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7734063985",
+    "callsPerDay": 5,
+    "avgDurationSec": 127,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9893465885",
+    "callsPerDay": 10,
+    "avgDurationSec": 274,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8842988689",
+    "callsPerDay": 8,
+    "avgDurationSec": 216,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9823465117",
+    "callsPerDay": 13,
+    "avgDurationSec": 207,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9141931303",
+    "callsPerDay": 13,
+    "avgDurationSec": 83,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6354186119",
+    "callsPerDay": 6,
+    "avgDurationSec": 176,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7727978414",
+    "callsPerDay": 2,
+    "avgDurationSec": 322,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8826229363",
+    "callsPerDay": 13,
+    "avgDurationSec": 260,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9877848320",
+    "callsPerDay": 1,
+    "avgDurationSec": 188,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8824499033",
+    "callsPerDay": 10,
+    "avgDurationSec": 129,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6384306580",
+    "callsPerDay": 14,
+    "avgDurationSec": 326,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9836726210",
+    "callsPerDay": 14,
+    "avgDurationSec": 82,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9853673397",
+    "callsPerDay": 5,
+    "avgDurationSec": 222,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8840665259",
+    "callsPerDay": 13,
+    "avgDurationSec": 353,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6327192426",
+    "callsPerDay": 8,
+    "avgDurationSec": 125,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9193670767",
+    "callsPerDay": 8,
+    "avgDurationSec": 198,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8871666355",
+    "callsPerDay": 12,
+    "avgDurationSec": 282,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7749054440",
+    "callsPerDay": 10,
+    "avgDurationSec": 94,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9826348256",
+    "callsPerDay": 4,
+    "avgDurationSec": 144,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8810868359",
+    "callsPerDay": 13,
+    "avgDurationSec": 141,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6360423313",
+    "callsPerDay": 3,
+    "avgDurationSec": 78,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9850189066",
+    "callsPerDay": 11,
+    "avgDurationSec": 353,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9113268995",
+    "callsPerDay": 2,
+    "avgDurationSec": 163,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9191121153",
+    "callsPerDay": 9,
+    "avgDurationSec": 72,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7766596127",
+    "callsPerDay": 3,
+    "avgDurationSec": 173,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9897520673",
+    "callsPerDay": 13,
+    "avgDurationSec": 316,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7756748990",
+    "callsPerDay": 5,
+    "avgDurationSec": 214,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9172926131",
+    "callsPerDay": 14,
+    "avgDurationSec": 273,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9832461926",
+    "callsPerDay": 15,
+    "avgDurationSec": 154,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8873836946",
+    "callsPerDay": 3,
+    "avgDurationSec": 323,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8826917575",
+    "callsPerDay": 5,
+    "avgDurationSec": 185,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9830006093",
+    "callsPerDay": 6,
+    "avgDurationSec": 218,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8841353763",
+    "callsPerDay": 10,
+    "avgDurationSec": 126,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7747661908",
+    "callsPerDay": 11,
+    "avgDurationSec": 280,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6340131814",
+    "callsPerDay": 11,
+    "avgDurationSec": 80,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9134355457",
+    "callsPerDay": 3,
+    "avgDurationSec": 269,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9181287016",
+    "callsPerDay": 3,
+    "avgDurationSec": 187,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8886631592",
+    "callsPerDay": 13,
+    "avgDurationSec": 278,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9151766027",
+    "callsPerDay": 8,
+    "avgDurationSec": 177,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7731573290",
+    "callsPerDay": 10,
+    "avgDurationSec": 101,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7751446380",
+    "callsPerDay": 4,
+    "avgDurationSec": 89,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6382107181",
+    "callsPerDay": 6,
+    "avgDurationSec": 209,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6387774187",
+    "callsPerDay": 11,
+    "avgDurationSec": 80,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8845528886",
+    "callsPerDay": 10,
+    "avgDurationSec": 241,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9822438207",
+    "callsPerDay": 6,
+    "avgDurationSec": 92,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7785150576",
+    "callsPerDay": 6,
+    "avgDurationSec": 359,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6335911518",
+    "callsPerDay": 9,
+    "avgDurationSec": 138,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9185279948",
+    "callsPerDay": 11,
+    "avgDurationSec": 119,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7791366009",
+    "callsPerDay": 1,
+    "avgDurationSec": 131,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9850121770",
+    "callsPerDay": 7,
+    "avgDurationSec": 108,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9127060845",
+    "callsPerDay": 4,
+    "avgDurationSec": 279,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9112820116",
+    "callsPerDay": 6,
+    "avgDurationSec": 314,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7752346186",
+    "callsPerDay": 15,
+    "avgDurationSec": 119,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6345019500",
+    "callsPerDay": 9,
+    "avgDurationSec": 125,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6393762359",
+    "callsPerDay": 1,
+    "avgDurationSec": 63,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9847877820",
+    "callsPerDay": 11,
+    "avgDurationSec": 201,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7762625513",
+    "callsPerDay": 3,
+    "avgDurationSec": 207,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9837207780",
+    "callsPerDay": 15,
+    "avgDurationSec": 175,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9182588415",
+    "callsPerDay": 15,
+    "avgDurationSec": 142,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7762371871",
+    "callsPerDay": 8,
+    "avgDurationSec": 70,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7715055610",
+    "callsPerDay": 1,
+    "avgDurationSec": 164,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9851242085",
+    "callsPerDay": 9,
+    "avgDurationSec": 64,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6337424136",
+    "callsPerDay": 5,
+    "avgDurationSec": 236,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6332197405",
+    "callsPerDay": 7,
+    "avgDurationSec": 149,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6388492046",
+    "callsPerDay": 2,
+    "avgDurationSec": 143,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8872341088",
+    "callsPerDay": 10,
+    "avgDurationSec": 252,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9114579484",
+    "callsPerDay": 8,
+    "avgDurationSec": 120,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9177859038",
+    "callsPerDay": 11,
+    "avgDurationSec": 298,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6336381167",
+    "callsPerDay": 9,
+    "avgDurationSec": 171,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9142620736",
+    "callsPerDay": 12,
+    "avgDurationSec": 327,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7747342716",
+    "callsPerDay": 13,
+    "avgDurationSec": 174,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6356017578",
+    "callsPerDay": 8,
+    "avgDurationSec": 96,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9831919188",
+    "callsPerDay": 4,
+    "avgDurationSec": 303,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9832923779",
+    "callsPerDay": 6,
+    "avgDurationSec": 126,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6323667988",
+    "callsPerDay": 3,
+    "avgDurationSec": 209,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9182091079",
+    "callsPerDay": 9,
+    "avgDurationSec": 108,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7750665677",
+    "callsPerDay": 7,
+    "avgDurationSec": 124,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7735173449",
+    "callsPerDay": 3,
+    "avgDurationSec": 113,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8842936663",
+    "callsPerDay": 4,
+    "avgDurationSec": 69,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8819862282",
+    "callsPerDay": 12,
+    "avgDurationSec": 94,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9851855395",
+    "callsPerDay": 12,
+    "avgDurationSec": 109,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7751169802",
+    "callsPerDay": 13,
+    "avgDurationSec": 291,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6388241008",
+    "callsPerDay": 14,
+    "avgDurationSec": 359,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7777988443",
+    "callsPerDay": 7,
+    "avgDurationSec": 285,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9119569313",
+    "callsPerDay": 7,
+    "avgDurationSec": 213,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6392809241",
+    "callsPerDay": 2,
+    "avgDurationSec": 64,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8811357794",
+    "callsPerDay": 9,
+    "avgDurationSec": 312,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9169328372",
+    "callsPerDay": 1,
+    "avgDurationSec": 245,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8826089000",
+    "callsPerDay": 1,
+    "avgDurationSec": 226,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9130128310",
+    "callsPerDay": 11,
+    "avgDurationSec": 161,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7714611134",
+    "callsPerDay": 9,
+    "avgDurationSec": 60,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9138972305",
+    "callsPerDay": 14,
+    "avgDurationSec": 141,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9892130906",
+    "callsPerDay": 9,
+    "avgDurationSec": 347,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9181368677",
+    "callsPerDay": 4,
+    "avgDurationSec": 241,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9175228244",
+    "callsPerDay": 4,
+    "avgDurationSec": 270,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6357650216",
+    "callsPerDay": 5,
+    "avgDurationSec": 117,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6344342938",
+    "callsPerDay": 12,
+    "avgDurationSec": 176,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6351573419",
+    "callsPerDay": 2,
+    "avgDurationSec": 250,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6383515006",
+    "callsPerDay": 12,
+    "avgDurationSec": 70,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7761197342",
+    "callsPerDay": 2,
+    "avgDurationSec": 304,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9134596539",
+    "callsPerDay": 10,
+    "avgDurationSec": 319,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9140542994",
+    "callsPerDay": 14,
+    "avgDurationSec": 291,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9131271579",
+    "callsPerDay": 4,
+    "avgDurationSec": 301,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6352387554",
+    "callsPerDay": 13,
+    "avgDurationSec": 88,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9894041051",
+    "callsPerDay": 11,
+    "avgDurationSec": 80,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9149330258",
+    "callsPerDay": 13,
+    "avgDurationSec": 256,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7724927489",
+    "callsPerDay": 8,
+    "avgDurationSec": 278,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9192853601",
+    "callsPerDay": 6,
+    "avgDurationSec": 204,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8888987699",
+    "callsPerDay": 15,
+    "avgDurationSec": 254,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6358906088",
+    "callsPerDay": 9,
+    "avgDurationSec": 221,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8898638209",
+    "callsPerDay": 1,
+    "avgDurationSec": 66,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6370306236",
+    "callsPerDay": 14,
+    "avgDurationSec": 226,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6385452452",
+    "callsPerDay": 15,
+    "avgDurationSec": 270,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9139906638",
+    "callsPerDay": 10,
+    "avgDurationSec": 289,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9182338518",
+    "callsPerDay": 15,
+    "avgDurationSec": 194,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6350659145",
+    "callsPerDay": 9,
+    "avgDurationSec": 289,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9123815332",
+    "callsPerDay": 14,
+    "avgDurationSec": 298,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7720995305",
+    "callsPerDay": 11,
+    "avgDurationSec": 219,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9831423624",
+    "callsPerDay": 7,
+    "avgDurationSec": 158,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9115992324",
+    "callsPerDay": 14,
+    "avgDurationSec": 231,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7789941150",
+    "callsPerDay": 7,
+    "avgDurationSec": 340,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7722717790",
+    "callsPerDay": 9,
+    "avgDurationSec": 201,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9163920868",
+    "callsPerDay": 1,
+    "avgDurationSec": 140,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6337132641",
+    "callsPerDay": 15,
+    "avgDurationSec": 98,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9172721918",
+    "callsPerDay": 11,
+    "avgDurationSec": 237,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9868096704",
+    "callsPerDay": 14,
+    "avgDurationSec": 79,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9171932357",
+    "callsPerDay": 13,
+    "avgDurationSec": 141,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8872126259",
+    "callsPerDay": 4,
+    "avgDurationSec": 90,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9165902961",
+    "callsPerDay": 4,
+    "avgDurationSec": 178,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9842905417",
+    "callsPerDay": 7,
+    "avgDurationSec": 258,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7792123272",
+    "callsPerDay": 9,
+    "avgDurationSec": 193,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7775329278",
+    "callsPerDay": 15,
+    "avgDurationSec": 91,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8895860091",
+    "callsPerDay": 8,
+    "avgDurationSec": 262,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9168979694",
+    "callsPerDay": 6,
+    "avgDurationSec": 294,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8845990814",
+    "callsPerDay": 6,
+    "avgDurationSec": 97,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9851461765",
+    "callsPerDay": 10,
+    "avgDurationSec": 240,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8857002474",
+    "callsPerDay": 5,
+    "avgDurationSec": 122,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8827544360",
+    "callsPerDay": 6,
+    "avgDurationSec": 74,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6348722494",
+    "callsPerDay": 6,
+    "avgDurationSec": 116,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9119263329",
+    "callsPerDay": 13,
+    "avgDurationSec": 263,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9827434807",
+    "callsPerDay": 2,
+    "avgDurationSec": 125,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8877167058",
+    "callsPerDay": 4,
+    "avgDurationSec": 221,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9171986529",
+    "callsPerDay": 1,
+    "avgDurationSec": 205,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7756711235",
+    "callsPerDay": 6,
+    "avgDurationSec": 190,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6382719733",
+    "callsPerDay": 6,
+    "avgDurationSec": 338,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9859188482",
+    "callsPerDay": 12,
+    "avgDurationSec": 255,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9128041558",
+    "callsPerDay": 10,
+    "avgDurationSec": 154,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9831629490",
+    "callsPerDay": 7,
+    "avgDurationSec": 226,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8817183454",
+    "callsPerDay": 1,
+    "avgDurationSec": 253,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8832105066",
+    "callsPerDay": 8,
+    "avgDurationSec": 218,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9837499813",
+    "callsPerDay": 5,
+    "avgDurationSec": 317,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9833649121",
+    "callsPerDay": 2,
+    "avgDurationSec": 182,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6348372531",
+    "callsPerDay": 8,
+    "avgDurationSec": 139,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6344804733",
+    "callsPerDay": 6,
+    "avgDurationSec": 90,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9120897271",
+    "callsPerDay": 15,
+    "avgDurationSec": 337,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8857532561",
+    "callsPerDay": 6,
+    "avgDurationSec": 167,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7717692405",
+    "callsPerDay": 10,
+    "avgDurationSec": 133,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8866356945",
+    "callsPerDay": 14,
+    "avgDurationSec": 157,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9141962976",
+    "callsPerDay": 3,
+    "avgDurationSec": 208,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "8890987152",
+    "callsPerDay": 10,
+    "avgDurationSec": 198,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9116631011",
+    "callsPerDay": 10,
+    "avgDurationSec": 269,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7731768130",
+    "callsPerDay": 3,
+    "avgDurationSec": 183,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "6395235520",
+    "callsPerDay": 4,
+    "avgDurationSec": 147,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9110777949",
+    "callsPerDay": 4,
+    "avgDurationSec": 186,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9133419072",
+    "callsPerDay": 4,
+    "avgDurationSec": 118,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9823734876",
+    "callsPerDay": 13,
+    "avgDurationSec": 112,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9184338034",
+    "callsPerDay": 14,
+    "avgDurationSec": 144,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7765309013",
+    "callsPerDay": 4,
+    "avgDurationSec": 158,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9188899894",
+    "callsPerDay": 1,
+    "avgDurationSec": 315,
+    "spamReports": 1,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "9198492559",
+    "callsPerDay": 7,
+    "avgDurationSec": 160,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "7723449984",
+    "callsPerDay": 9,
+    "avgDurationSec": 291,
+    "spamReports": 0,
+    "isSpam": 0
+  },
+  {
+    "phoneNumber": "1409099832",
+    "callsPerDay": 90,
+    "avgDurationSec": 10,
+    "spamReports": 9,
+    "isSpam": 1
+  },
+  {
+    "phoneNumber": "1408979474",
+    "callsPerDay": 50,
+    "avgDurationSec": 10,
+    "spamReports": 5,
+    "isSpam": 1
+  }
+  
+    
+]
